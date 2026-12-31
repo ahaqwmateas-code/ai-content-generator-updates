@@ -1,0 +1,49 @@
+name: Attach release assets
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the published files
+        uses: actions/checkout@v4
+
+      - name: Attach the published files to the matching release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION="$(python3 -c 'import json; print(json.load(open("update.json"))["version"])')"
+          TAG="v${VERSION}"
+          test -f AI-Content-Generator.apk
+          test -f AI-Content-Generator-unsigned.ipa
+          test -f AI-Content-Generator-iOS-simulator.zip
+          cat > RELEASE_NOTES.md <<EOF
+          # AI Content Generator ${VERSION}
+
+          ## Android phone
+          \`AI-Content-Generator.apk\` is the signed Android app. Download it on the phone and open it. If Android asks, allow installs from your browser or Files.
+
+          ## iPhone
+          \`AI-Content-Generator-unsigned.ipa\` is an unsigned iPhone package. It cannot be installed on a real iPhone until it is signed with an Apple Developer account.
+          \`AI-Content-Generator-iOS-simulator.zip\` is the app for the iOS Simulator on a Mac. It does not install on a phone.
+
+          Until a signed iPhone build is available, open the web app in Safari, tap Share, then Add to Home Screen.
+
+          A signed file named \`AI-Content-Generator.ipa\` is added, and uploaded to TestFlight, only after the Apple signing secrets are set.
+          EOF
+          # The heredoc above is indented because it lives in this workflow file.
+          sed -i 's/^          //' RELEASE_NOTES.md
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes-file RELEASE_NOTES.md
+          files=(AI-Content-Generator.apk AI-Content-Generator-unsigned.ipa AI-Content-Generator-iOS-simulator.zip)
+          if [ -f AI-Content-Generator.ipa ]; then
+            files+=(AI-Content-Generator.ipa)
+          fi
+          gh release upload "$TAG" "${files[@]}" --clobber
+          gh release edit "$TAG" --notes-file RELEASE_NOTES.md
