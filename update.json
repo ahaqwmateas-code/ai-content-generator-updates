@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "released": "2026-12-31",
+  "notes": "iPhone build, share sheet, system appearance, update checks, and a fresh prompt set with example images.",
+  "apk": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/AI-Content-Generator.apk",
+  "ipa": null,
+  "prompts": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/prompts.json"
+}
