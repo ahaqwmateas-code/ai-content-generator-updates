@@ -1,8 +1,8 @@
 {
   "version": "1.1.0",
   "released": "2026-12-31",
-  "notes": "Image, video, editor, health camera, and fresh prompts. Optional Pollinations key stays on the device.",
-  "apk": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/AI-Content-Generator.apk",
+  "notes": "Signed Android APK is on the release. The unsigned iPhone package cannot be installed until it is signed with an Apple Developer account. Safari Share, then Add to Home Screen, works before then.",
+  "apk": "https://github.com/ahaqwmateas-code/ai-content-generator-updates/releases/download/v1.1.0/AI-Content-Generator.apk",
   "ipa": null,
   "prompts": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/prompts.json"
 }
