@@ -1,148 +1,148 @@
 {
   "version": "2026-12-31",
-  "updated": "2026-12-31T15:28:36.619Z",
+  "updated": "2026-12-31T15:54:39.096Z",
   "prompts": [
     {
       "category": "video",
-      "prompt": "A dawn drone shot gliding over a glass city as the first trains cross a river of mist.",
+      "prompt": "A cyberpunk cityscape at night with flying cars",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-01.jpg",
       "year": 2026
     },
     {
-      "category": "video",
-      "prompt": "Slow push-in on a ceramic cup as steam curls into a shaft of morning window light.",
+      "category": "image",
+      "prompt": "A cozy coffee shop interior with warm lighting",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-02.jpg",
       "year": 2026
     },
     {
-      "category": "video",
-      "prompt": "A handheld walk through a rain market, lanterns reflecting in puddles, gentle camera sway.",
+      "category": "avatar",
+      "prompt": "A futuristic robot with glowing blue eyes",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-03.jpg",
       "year": 2026
     },
     {
-      "category": "video",
-      "prompt": "Time-lapse of a desert camp from blue hour to a sky full of the Milky Way.",
+      "category": "enhance",
+      "prompt": "An old photograph of a street market with vibrant colors",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-04.jpg",
       "year": 2026
     },
     {
-      "category": "image",
-      "prompt": "Photorealistic red apple on a white table, soft window light, shallow depth of field.",
+      "category": "trending",
+      "prompt": "A minimalist landscape with pastel sunset colors",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-05.jpg",
       "year": 2026
     },
     {
-      "category": "image",
-      "prompt": "Editorial portrait of a violinist backstage, tungsten light, film grain, 85mm look.",
+      "category": "general",
+      "prompt": "A cute baby otter holding a seashell",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-06.jpg",
       "year": 2026
     },
     {
-      "category": "image",
-      "prompt": "Illustrated coastal town stacked on cliffs, clear shapes, warm evening palette.",
+      "category": "video",
+      "prompt": "Time-lapse of a blooming flower opening",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-07.jpg",
       "year": 2026
     },
     {
       "category": "image",
-      "prompt": "Macro of frost on a bicycle bell, cool blue light, crisp detail.",
+      "prompt": "A vintage car driving on a coastal highway",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-08.jpg",
       "year": 2026
     },
     {
       "category": "avatar",
-      "prompt": "A confident product presenter in a bright studio, natural expression, waist-up framing.",
+      "prompt": "An elegant anime-style samurai warrior",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-09.jpg",
       "year": 2026
     },
     {
-      "category": "avatar",
-      "prompt": "A friendly science explainer avatar with glasses, soft key light, plain backdrop.",
+      "category": "enhance",
+      "prompt": "A black and white portrait with high contrast",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-10.jpg",
       "year": 2026
     },
     {
-      "category": "avatar",
-      "prompt": "A stylized travel host on a rooftop at sunset, wind in their jacket, looking to camera.",
+      "category": "trending",
+      "prompt": "A fantasy forest with magical glowing mushrooms",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-11.jpg",
       "year": 2026
     },
     {
-      "category": "avatar",
-      "prompt": "A calm news anchor at a curved desk, accurate skin tone, clean broadcast lighting.",
+      "category": "general",
+      "prompt": "A golden retriever puppy playing in the snow",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-12.jpg",
       "year": 2026
     },
     {
-      "category": "enhance",
-      "prompt": "Restore this family photo: remove blur, keep faces, lift faded color without plastic skin.",
+      "category": "video",
+      "prompt": "A drone shot flying over a mountain range",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-13.jpg",
       "year": 2026
     },
     {
-      "category": "enhance",
-      "prompt": "Make this product photo sharper and brighter while keeping the same object and background.",
+      "category": "image",
+      "prompt": "A steampunk mechanical clockwork mechanism",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-14.jpg",
       "year": 2026
     },
     {
-      "category": "enhance",
-      "prompt": "Clean noise from a night street photo and recover shadow detail without inventing lights.",
+      "category": "avatar",
+      "prompt": "A cybernetic ninja in dark armor",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-15.jpg",
       "year": 2026
     },
     {
       "category": "enhance",
-      "prompt": "Upscale this sketch into a crisp illustration while preserving the original line work.",
+      "prompt": "A sunrise over a calm ocean waves",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-16.jpg",
       "year": 2026
     },
     {
       "category": "trending",
-      "prompt": "A quiet luxury kitchen at sunrise, stone, linen, and one bowl of citrus, magazine realism.",
+      "prompt": "A vibrant street art mural in a city alley",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-17.jpg",
       "year": 2026
     },
     {
-      "category": "trending",
-      "prompt": "A small electric boat crossing a flooded old town, reflections of pastel houses.",
+      "category": "general",
+      "prompt": "A delicious slice of chocolate cake on a plate",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-18.jpg",
       "year": 2026
     },
     {
-      "category": "trending",
-      "prompt": "A ceramic studio with clay-covered hands, north light, documentary photograph.",
+      "category": "video",
+      "prompt": "Water droplets falling into a still pond",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-19.jpg",
       "year": 2026
     },
     {
-      "category": "trending",
-      "prompt": "A night train window with city lights streaking, cozy seat, cinematic still.",
+      "category": "image",
+      "prompt": "A futuristic city skyline at dawn",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-20.jpg",
       "year": 2026
     },
     {
-      "category": "general",
-      "prompt": "A paper kite over a green hillside, child just out of frame, bright natural color.",
+      "category": "avatar",
+      "prompt": "A mystical forest elf archer",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-21.jpg",
       "year": 2026
     },
     {
-      "category": "general",
-      "prompt": "A library table with an open atlas, brass lamp, and a cup of tea, warm realism.",
+      "category": "enhance",
+      "prompt": "An old photo of a vintage car restored to color",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-22.jpg",
       "year": 2026
     },
     {
-      "category": "general",
-      "prompt": "A greenhouse after rain, droplets on glass, ferns, soft overcast light.",
+      "category": "trending",
+      "prompt": "A digital art portrait with neon lighting",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-23.jpg",
       "year": 2026
     },
     {
       "category": "general",
-      "prompt": "A bicycle leaning on a seaside wall, late afternoon, long shadows, photorealistic.",
+      "prompt": "A panda bear eating bamboo in a forest",
       "image": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/images/prompt-24.jpg",
       "year": 2026
     }
