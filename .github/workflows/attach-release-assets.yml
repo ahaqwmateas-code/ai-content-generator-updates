@@ -2,7 +2,7 @@ name: Attach release assets
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '*/10 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -21,6 +21,12 @@ jobs:
         run: |
           VERSION="$(python3 -c 'import json; print(json.load(open("update.json"))["version"])')"
           TAG="v${VERSION}"
+          APK_VERSION="$(tr -d '[:space:]' < apk-version.txt 2>/dev/null || true)"
+          IOS_VERSION="$(tr -d '[:space:]' < ios-version.txt 2>/dev/null || true)"
+          if [ "$APK_VERSION" != "$VERSION" ] || [ "$IOS_VERSION" != "$VERSION" ]; then
+            echo "Waiting for both phone builds of ${VERSION}. Android file is ${APK_VERSION:-missing}; iPhone files are ${IOS_VERSION:-missing}."
+            exit 0
+          fi
           test -f AI-Content-Generator.apk
           test -f AI-Content-Generator-unsigned.ipa
           test -f AI-Content-Generator-iOS-simulator.zip
@@ -38,7 +44,6 @@ jobs:
 
           A signed file named \`AI-Content-Generator.ipa\` is added, and uploaded to TestFlight, only after the Apple signing secrets are set.
           EOF
-          # The heredoc above is indented because it lives in this workflow file.
           sed -i 's/^          //' RELEASE_NOTES.md
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes-file RELEASE_NOTES.md
           files=(AI-Content-Generator.apk AI-Content-Generator-unsigned.ipa AI-Content-Generator-iOS-simulator.zip)
