@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "released": "2026-12-31",
+  "version": "1.2.0",
+  "released": "2027-01-02",
   "notes": "Signed Android APK is on the release. The unsigned iPhone package cannot be installed until it is signed with an Apple Developer account. Safari Share, then Add to Home Screen, works before then.",
-  "apk": "https://github.com/ahaqwmateas-code/ai-content-generator-updates/releases/download/v1.1.0/AI-Content-Generator.apk",
+  "apk": "https://github.com/ahaqwmateas-code/ai-content-generator-updates/releases/download/v1.2.0/AI-Content-Generator.apk",
   "ipa": null,
   "prompts": "https://raw.githubusercontent.com/ahaqwmateas-code/ai-content-generator-updates/main/prompts.json"
 }
